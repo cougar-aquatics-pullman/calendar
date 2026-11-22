@@ -1044,30 +1044,6 @@
     "source": "google"
   },
   {
-    "date": "2026-11-14",
-    "start": "2026-11-15T06:30:00.000Z",
-    "end": "2026-11-15T08:00:00.000Z",
-    "title": "Football Game Cleanup-11/14/2026",
-    "type": "club",
-    "detail": "10:30 PM  -  12:00 AM  |  1775 NE Stadium Way, Pullman, WA 99164, USA",
-    "location": "1775 NE Stadium Way, Pullman, WA 99164, USA",
-    "allDay": false,
-    "color": "#FAD165",
-    "source": "stack"
-  },
-  {
-    "date": "2026-11-15",
-    "start": "2026-11-15T06:30:00.000Z",
-    "end": "2026-11-15T08:00:00.000Z",
-    "title": "Football Game Cleanup-11/14/2026",
-    "type": "club",
-    "detail": "10:30 PM  -  12:00 AM  |  1775 NE Stadium Way, Pullman, WA 99164, USA",
-    "location": "1775 NE Stadium Way, Pullman, WA 99164, USA",
-    "allDay": false,
-    "color": "#FAD165",
-    "source": "stack"
-  },
-  {
     "date": "2026-11-16",
     "start": "2026-11-16T13:30:00.000Z",
     "end": "2026-11-16T15:00:00.000Z",
