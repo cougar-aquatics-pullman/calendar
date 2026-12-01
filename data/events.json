@@ -2569,6 +2569,18 @@
   },
   {
     "date": "2027-02-12",
+    "start": "2027-02-12T08:00:00.000Z",
+    "end": "2027-02-14T08:00:00.000Z",
+    "title": "2027 IES JR Championships",
+    "type": "meet",
+    "detail": "12:00 AM  -  12:00 AM",
+    "location": "",
+    "allDay": false,
+    "color": "#9f1723",
+    "source": "gomotion"
+  },
+  {
+    "date": "2027-02-12",
     "start": "2027-02-12T13:30:00.000Z",
     "end": "2027-02-12T15:00:00.000Z",
     "title": "Nat (swim)",
@@ -2593,6 +2605,18 @@
   },
   {
     "date": "2027-02-13",
+    "start": "2027-02-12T08:00:00.000Z",
+    "end": "2027-02-14T08:00:00.000Z",
+    "title": "2027 IES JR Championships",
+    "type": "meet",
+    "detail": "12:00 AM  -  12:00 AM",
+    "location": "",
+    "allDay": false,
+    "color": "#9f1723",
+    "source": "gomotion"
+  },
+  {
+    "date": "2027-02-13",
     "start": "2027-02-13T16:00:00.000Z",
     "end": "2027-02-13T17:00:00.000Z",
     "title": "Nat (weights)",
@@ -2614,6 +2638,18 @@
     "allDay": false,
     "color": "#92E1C0",
     "source": "google"
+  },
+  {
+    "date": "2027-02-14",
+    "start": "2027-02-12T08:00:00.000Z",
+    "end": "2027-02-14T08:00:00.000Z",
+    "title": "2027 IES JR Championships",
+    "type": "meet",
+    "detail": "12:00 AM  -  12:00 AM",
+    "location": "",
+    "allDay": false,
+    "color": "#9f1723",
+    "source": "gomotion"
   },
   {
     "date": "2027-02-15",
@@ -2809,6 +2845,18 @@
   },
   {
     "date": "2027-02-26",
+    "start": "2027-02-26T08:00:00.000Z",
+    "end": "2027-02-28T08:00:00.000Z",
+    "title": "2027 IES Short Course Championships",
+    "type": "meet",
+    "detail": "12:00 AM  -  12:00 AM",
+    "location": "",
+    "allDay": false,
+    "color": "#9f1723",
+    "source": "gomotion"
+  },
+  {
+    "date": "2027-02-26",
     "start": "2027-02-26T13:30:00.000Z",
     "end": "2027-02-26T15:00:00.000Z",
     "title": "Nat (swim)",
@@ -2833,6 +2881,18 @@
   },
   {
     "date": "2027-02-27",
+    "start": "2027-02-26T08:00:00.000Z",
+    "end": "2027-02-28T08:00:00.000Z",
+    "title": "2027 IES Short Course Championships",
+    "type": "meet",
+    "detail": "12:00 AM  -  12:00 AM",
+    "location": "",
+    "allDay": false,
+    "color": "#9f1723",
+    "source": "gomotion"
+  },
+  {
+    "date": "2027-02-27",
     "start": "2027-02-27T16:00:00.000Z",
     "end": "2027-02-27T17:00:00.000Z",
     "title": "Nat (weights)",
@@ -2854,6 +2914,18 @@
     "allDay": false,
     "color": "#92E1C0",
     "source": "google"
+  },
+  {
+    "date": "2027-02-28",
+    "start": "2027-02-26T08:00:00.000Z",
+    "end": "2027-02-28T08:00:00.000Z",
+    "title": "2027 IES Short Course Championships",
+    "type": "meet",
+    "detail": "12:00 AM  -  12:00 AM",
+    "location": "",
+    "allDay": false,
+    "color": "#9f1723",
+    "source": "gomotion"
   },
   {
     "date": "2027-03-01",
