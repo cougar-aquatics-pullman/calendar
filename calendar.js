@@ -331,7 +331,7 @@ function groupedUpcomingMeets(){
     });
   });
 
-  return groups.slice(0,6);
+  return groups.slice(0,12);
 }
 
 function meetLabelParts(group){
