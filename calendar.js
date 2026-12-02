@@ -303,33 +303,45 @@ function groupedUpcomingMeets(){
   const source=events
     .filter(e=>e.type==="meet" && e.date>=today)
     .slice()
-    .sort((a,b)=>{
-      const byDate=a.date.localeCompare(b.date);
-      if(byDate!==0) return byDate;
-      return (a.title||"").localeCompare(b.title||"");
-    });
+    .sort((a,b)=>
+      a.date.localeCompare(b.date) ||
+      (a.title||"").localeCompare(b.title||"")
+    );
 
   const groups=[];
+  const lastByMeet=new Map();
 
   source.forEach(e=>{
-    const last=groups[groups.length-1];
+    const title=e.title||"Meet";
+    const location=e.location||"";
+    const key=JSON.stringify([title,location]);
 
-    if(
-      last &&
-      last.title===e.title &&
-      nextDateString(last.endDate)===e.date
-    ){
+    const last=lastByMeet.get(key);
+
+    if(last && last.endDate===e.date){
+      return;
+    }
+
+    if(last && nextDateString(last.endDate)===e.date){
       last.endDate=e.date;
       return;
     }
 
-    groups.push({
-      title:e.title||"Meet",
+    const group={
+      title:title,
       startDate:e.date,
       endDate:e.date,
-      location:e.location||""
-    });
+      location:location
+    };
+
+    groups.push(group);
+    lastByMeet.set(key,group);
   });
+
+  groups.sort((a,b)=>
+    a.startDate.localeCompare(b.startDate) ||
+    a.title.localeCompare(b.title)
+  );
 
   return groups.slice(0,12);
 }
