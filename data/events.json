@@ -1764,6 +1764,18 @@
     "source": "google"
   },
   {
+    "date": "2026-12-28",
+    "start": "2026-12-29T07:59:00.000Z",
+    "end": "2026-12-29T07:59:00.000Z",
+    "title": "Entries Due - Hells Canyon Winter Invitational",
+    "type": "important",
+    "detail": "11:59 PM  -  11:59 PM",
+    "location": "",
+    "allDay": false,
+    "color": "#F83A22",
+    "source": "google"
+  },
+  {
     "date": "2026-12-29",
     "start": "2026-12-30T01:00:00.000Z",
     "end": "2026-12-30T03:00:00.000Z",
